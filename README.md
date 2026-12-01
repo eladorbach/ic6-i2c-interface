@@ -4,6 +4,11 @@
 
 # Life Fitness / ICG IC6 I²C Interface
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706836.svg)](https://doi.org/10.5281/zenodo.24706836)
+
+**Citation:** [All versions](https://doi.org/10.5281/zenodo.24706836) · [v1.0.0](https://doi.org/10.5281/zenodo.24706837) · [ORCID](https://orcid.org/0009-0001-5481-9359)
+
+
 A practical hardware and protocol reference for connecting the **Life Fitness / ICG IC6 indoor cycling bike** to custom controllers such as **Arduino, ESP32, Raspberry Pi, Jetson, and other Linux SBCs**.
 
 This project documents the IC6 four-wire console connection, I²C addresses and packets, DB9 wiring, cadence reads, raw brake-position data, battery/charger state, checksums, and example code for building custom displays, BLE bridges, ride loggers, and replacement consoles.
