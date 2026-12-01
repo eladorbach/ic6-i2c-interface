@@ -1,0 +1,22 @@
+{
+  "title": "Life Fitness / ICG IC6 I\u00b2C Interface",
+  "description": "Independent hardware interoperability documentation and example software for the IC6 indoor cycling bike, including I\u00b2C protocol, wiring, cadence and brake position readings. Existing repository notices and third-party rights remain applicable.",
+  "creators": [
+    {
+      "name": "Orbach, Elad",
+      "orcid": "0009-0001-5481-9359",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Embedded systems",
+    "I2C",
+    "Hardware interoperability",
+    "Arduino",
+    "IC6"
+  ]
+}
